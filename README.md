@@ -96,4 +96,4 @@ flutter test
 flutter build apk --release
 ```
 
-Release APK output path: `build/app/outputs/flutter-apk/app-release.apk`.
+
